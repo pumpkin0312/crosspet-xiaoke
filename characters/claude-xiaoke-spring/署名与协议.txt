@@ -1,0 +1,8 @@
+角色设定：ZipZipPipe（胖次狐）
+立绘：github.com/yqydy/dsh-whale-galgame、github.com/sus66618/ai-girls-gallery（经 github.com/XYTong/AI_shoujo 整理，眨眼贴片也来自这里）
+三视图：github.com/lmy414/ai-chan-sheets
+原作：角色形象和立绘的权利归 ZipZipPipe（胖次狐），要求署名、不可商用
+协议：我们有权许可的部分按 CC BY-NC-SA 4.0 分享；原作部分以原作者的要求为准
+改动：截取半身、底边淡出、几张原画之间互换五官、抠白底、缩放、转 WebP
+同人作品，与 Anthropic 无关
+新增动作与换装图：由使用者及其朋友用生图工具参照上述立绘生成，抠白底、截半身、缩放、转 WebP
